@@ -157,7 +157,7 @@ GET /transactions/?type=expense&start_date=2026-01-01&end_date=2026-04-30
 - Roles are set at registration for simplicity. In a real system, only admins would assign roles.
 - Viewers only see their own transactions. Analysts and admins see everything.
 - Only admins can delete transactions to avoid accidental data loss.
-- Soft delete was skipped to keep things simple — hard delete is used instead.
+- Soft delete was skipped to keep things simple, hard delete is used instead.
 - bcrypt is pinned to 4.0.1 because passlib 1.7.4 is not compatible with newer bcrypt versions.
 - Tables are created automatically on server startup using SQLAlchemy's create_all.
 
